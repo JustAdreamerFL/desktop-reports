@@ -24,7 +24,7 @@ be overwritten.
    Match the structure of an existing post. Each post uses this frontmatter:
    ```
    ---
-   title: "Title of the post"
+   title: "Project 1.2.3: subtitle naming the main thing in this release"
    description: "One-sentence summary."
    pubDate: 2026-09-11
    tags: ["kde", "desktop-environment", "release-notes"]
@@ -32,6 +32,11 @@ be overwritten.
    version: "6.8.0"          # optional
    ---
    ```
+   Title rule: `Project version: subtitle` where the subtitle (about 4 to 9
+   words) names the main thing or dominant theme of that release, in the short
+   concrete style of This Week in GNOME / This Week in KDE Plasma headings.
+   Never use generic placeholders such as "what actually changed", "what's
+   new", "the final release" or "bugfix update" as the subtitle.
    Sections, in order:
    - `## Things worth your attention` (with `###` subsections per area)
    - `## Smaller changes`

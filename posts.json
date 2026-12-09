@@ -14,7 +14,7 @@
   },
   {
     "slug": "zorin-182",
-    "title": "Zorin OS 18.2: eight Office fonts, Wine 11, Brave Origin default",
+    "title": "Zorin OS 18.2: Brave Origin becomes the default browser",
     "description": "The December point release adds eight metric-compatible fonts for Office documents, Wine 11, a browser chooser, Brave Origin as the default browser and the Linux 7 kernel.",
     "pubDate": "2026-12-09T00:00:00.000Z",
     "tags": [
@@ -27,7 +27,7 @@
   },
   {
     "slug": "cinnamon-685",
-    "title": "Cinnamon 6.8.5: keyring retry returns, duplicate notifications gone",
+    "title": "Cinnamon 6.8.5: keyring retry finally returns",
     "description": "A fix-only point release tagged December 7 that repairs the keyring password retry, screen shield tab cycling, duplicate network notifications and touchscreen gesture rotation.",
     "pubDate": "2026-12-07T00:00:00.000Z",
     "tags": [
@@ -55,7 +55,7 @@
   },
   {
     "slug": "debian-13-8",
-    "title": "Debian 13.8: security fixes, GRUB Secure Boot repair leads",
+    "title": "Debian 13.8: security fixes headline the point release",
     "description": "The eighth trixie point release landed on November 21, 2026. It folds in a large batch of security fixes, a GRUB Secure Boot fix, fresh Intel microcode, glibc corrections, and an installer kernel bump. Here is the concrete list.",
     "pubDate": "2026-11-24T00:00:00.000Z",
     "tags": [
@@ -69,7 +69,7 @@
   },
   {
     "slug": "flatpak-1194",
-    "title": "Flatpak 1.19.4: two security fixes plus new search filters",
+    "title": "Flatpak 1.19.4: two security fixes land",
     "description": "A beta development prerelease with two security fixes, COSMIC applet desktop keys, and new search filters. It also absorbs the withdrawn 1.19.3 tag, so this is the first usable release of that batch.",
     "pubDate": "2026-11-24T00:00:00.000Z",
     "tags": [
@@ -83,7 +83,7 @@
   },
   {
     "slug": "cinnamon-684",
-    "title": "Cinnamon 6.8.4: modal dialogs stay put, workspace switches finish",
+    "title": "Cinnamon 6.8.4: modal dialogs stop closing too early",
     "description": "A small stable point release from November 20 that fixes modal dialogs closing too early, workspace switches that never finished, and a lock screen that showed the default avatar. It also brings a round of translation regeneration.",
     "pubDate": "2026-11-21T00:00:00.000Z",
     "tags": [
@@ -96,7 +96,7 @@
   },
   {
     "slug": "plasma-683",
-    "title": "KDE Plasma 6.8.3: multi-GPU workarounds and screencast pacing repaired",
+    "title": "KDE Plasma 6.8.3: multi-GPU workarounds get repaired",
     "description": "The third stable 6.8 update repairs multi-GPU workarounds, screencast frame pacing, and a suspend delay. Desktop focus, panel cloning, screenshots, and everyday widgets also get fixes.",
     "pubDate": "2026-11-10T00:00:00.000Z",
     "tags": [
@@ -110,7 +110,7 @@
   },
   {
     "slug": "cinnamon-680",
-    "title": "Cinnamon 6.8.0: finger gestures, per-monitor wallpapers, Wayland leaves experimental",
+    "title": "Cinnamon 6.8.0: finger gestures land on X11 and Wayland",
     "description": "Cinnamon 6.8 brings finger-tracking gestures, per-monitor backgrounds and a Wayland session without the experimental label. The release also changes input methods, notifications and the lock screen, with limits worth checking before switching sessions.",
     "pubDate": "2026-11-04T00:00:00.000Z",
     "tags": [
@@ -124,7 +124,7 @@
   },
   {
     "slug": "fedora-45",
-    "title": "Fedora Linux 45: GNOME 51 and Plasma 6.8 arrive together",
+    "title": "Fedora Linux 45: GNOME 51 becomes the default desktop",
     "description": "Fedora 45 went GA on November 3, 2026 after two postponements. It ships GNOME 51, KDE Plasma 6.8, Linux 7.2, and a long list of system-wide changes: kmscon as the VT console, enforced RPM signature checking, oo7 secret storage, Stratis in Anaconda, Podman 6, and more.",
     "pubDate": "2026-11-03T00:00:00.000Z",
     "tags": [
@@ -137,7 +137,7 @@
   },
   {
     "slug": "arch-2026-11-01",
-    "title": "Arch Linux 2026.11.01: Linux 7.2.11 and October security fixes",
+    "title": "Arch Linux 2026.11.01: built on Linux 7.2.11",
     "description": "Monthly snapshot built around Linux 7.2.11, still carrying Archinstall 4.5, plus the PHP RCE and compromised-CA security fixes that landed in October. Existing systems need only pacman -Syu.",
     "pubDate": "2026-11-01T00:00:00.000Z",
     "tags": [
@@ -164,7 +164,7 @@
   },
   {
     "slug": "plasma-682",
-    "title": "KDE Plasma 6.8.2: Wayland timing trouble disabled, widgets repaired",
+    "title": "KDE Plasma 6.8.2: troublesome Wayland commit timing is switched off",
     "description": "The second stable 6.8 update disables troublesome Wayland commit timing, fixes multi-GPU rendering and Sticky Keys, and repairs desktop widgets. Remote desktop, Discover, and the login manager also get corrections.",
     "pubDate": "2026-10-27T00:00:00.000Z",
     "tags": [
@@ -192,7 +192,7 @@
   },
   {
     "slug": "ubuntu-26-10",
-    "title": "Ubuntu 26.10 Stonking Stingray: Rust coreutils migration completes, Myna joins",
+    "title": "Ubuntu 26.10 Stonking Stingray: Rust coreutils migration completes",
     "description": "The October 2026 interim release ships Linux 7.3, GNOME 51, completes the Rust coreutils migration, and introduces Myna local speech-to-text. Nine months of support, until July 2027.",
     "pubDate": "2026-10-19T00:00:00.000Z",
     "tags": [
@@ -205,7 +205,7 @@
   },
   {
     "slug": "cosmic-epoch-1-9-0-what-changed",
-    "title": "COSMIC Epoch 1.9.0: on-screen keyboard and image viewer join",
+    "title": "COSMIC Epoch 1.9.0: on-screen keyboard joins the desktop",
     "description": "System76 tagged a coordinated submodule bump that adds two new modules to the epoch: cosmic-osk, the on-screen keyboard, and cosmic-viewer, the image viewer. git-lfs becomes a required dependency.",
     "pubDate": "2026-09-24T00:00:00.000Z",
     "tags": [
@@ -220,7 +220,7 @@
   },
   {
     "slug": "plasma-68-rc-what-changed",
-    "title": "KDE Plasma 6.8 RC: Union theming expands, KWin leak plugged",
+    "title": "KDE Plasma 6.8 RC: Union theming enters its second phase",
     "description": "The release candidate (Beta 2, versioned 6.7.91) is out, the feature freeze is in effect, and the final release lands October 14. Here is everything that changed since the beta, including the Union QtWidgets preview, a KWin memory leak fix, and dozens of polishing touches.",
     "pubDate": "2026-09-24T00:00:00.000Z",
     "tags": [
@@ -235,7 +235,7 @@
   },
   {
     "slug": "gnome-51-0-final-release",
-    "title": "GNOME 51 “A Coruña”: cross-GPU scan-out and pointer profiles ship",
+    "title": "GNOME 51 “A Coruña”: cross-GPU scan-out finally ships",
     "description": "GNOME 51.0 is out. The beta we previewed in August has shipped, with cross-GPU scan-out, custom pointer acceleration profiles, and a final batch of bug fixes added since the freeze report.",
     "pubDate": "2026-09-17T00:00:00.000Z",
     "tags": [
@@ -263,7 +263,7 @@
   },
   {
     "slug": "pantheon-8-1",
-    "title": "Pantheon 8.1: Secure Session by default, blur behind the Dock",
+    "title": "Pantheon 8.1: Secure Session becomes the default",
     "description": "Elementary OS 8.1 ships with the Secure Session as default, a blur-behind Dock, background-app management, new Monitor and Maps apps, and over 1,100 fixed issues.",
     "pubDate": "2026-09-11T00:00:00.000Z",
     "tags": [
@@ -278,7 +278,7 @@
   },
   {
     "slug": "cosmic-epoch-1-8-0-what-changed",
-    "title": "COSMIC Epoch 1.8.0: compositor overhaul brings tablet emulation",
+    "title": "COSMIC Epoch 1.8.0: a compositor overhaul takes shape",
     "description": "System76 tagged a coordinated submodule bump centered on a major cosmic-comp compositor overhaul. Tablet emulation, libei pasteboard sharing, rounded window corners, and multi-factor PAM login are the headliners, plus a raft of fixes across applets, files, and the greeter.",
     "pubDate": "2026-09-10T00:00:00.000Z",
     "tags": [
@@ -293,7 +293,7 @@
   },
   {
     "slug": "plasma-68-beta-whats-new",
-    "title": "KDE Plasma 6.8 Beta: CSD windows get shadows, NVIDIA triple buffering",
+    "title": "KDE Plasma 6.8 Beta: CSD windows finally get shadows",
     "description": "The first beta is out, feature freeze started September 10, and the final release lands October 14. Here is everything noteworthy, everything minor, and the bug fixes worth knowing about, sorted into sections you can actually read.",
     "pubDate": "2026-09-10T00:00:00.000Z",
     "tags": [
@@ -308,7 +308,7 @@
   },
   {
     "slug": "plasma-675",
-    "title": "KDE Plasma 6.7.5: last stop before 6.8, HDR colors fixed",
+    "title": "KDE Plasma 6.7.5: the last stop before 6.8",
     "description": "Released September 8, 2026, this is the fifth maintenance update in the Plasma 6.7 series. It brings a month of translation updates and targeted fixes across KWin, Discover, the Task Manager, and system daemons.",
     "pubDate": "2026-09-08T00:00:00.000Z",
     "tags": [
@@ -337,7 +337,7 @@
   },
   {
     "slug": "arch-2026-09-01",
-    "title": "Arch Linux 2026.09.01: first ISO on Linux 7.2.2 with a fresh toolchain",
+    "title": "Arch Linux 2026.09.01: first ISO on Linux 7.2.2",
     "description": "First Arch ISO to ship with Linux 7.2.2. GCC 16.2.1, glibc 2.44, Python 3.14.7, mkinitcpio 41.1, NVIDIA 610.57.04, COSMIC 1.7, and KDE Plasma 6.7.4 land in the same snapshot.",
     "pubDate": "2026-09-02T00:00:00.000Z",
     "tags": [
@@ -350,7 +350,7 @@
   },
   {
     "slug": "ubuntu-26-04-1",
-    "title": "Ubuntu 26.04.1 LTS: refreshed ISOs, security updates through August",
+    "title": "Ubuntu 26.04.1 LTS: refreshed ISOs carry the point release",
     "description": "Resolute Raccoon's first point release shipped on August 27 with refreshed ISOs, a stack of desktop and kernel fixes, and security updates through August 25. No new HWE stack, that waits for 26.04.2.",
     "pubDate": "2026-08-29T00:00:00.000Z",
     "tags": [
@@ -378,7 +378,7 @@
   },
   {
     "slug": "gnome-51-whats-new",
-    "title": "GNOME 51 “A Coruña”: window blur, frame timing, SVG cursors lead",
+    "title": "GNOME 51 “A Coruña”: window blur reaches Wayland",
     "description": "Alpha and beta are out, the final release lands September 16. Here is everything noteworthy, everything minor, and the bug fixes worth knowing about, sorted into sections you can actually read.",
     "pubDate": "2026-08-26T00:00:00.000Z",
     "tags": [

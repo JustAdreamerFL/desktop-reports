@@ -33,8 +33,9 @@ be overwritten.
    ---
    ```
    Title rule: `Project version: subtitle` where the subtitle (about 4 to 9
-   words) names the main thing or dominant theme of that release, in the short
+   words) names exactly one main thing from that release, in the short
    concrete style of This Week in GNOME / This Week in KDE Plasma headings.
+   Never list two or more changes in the subtitle.
    Never use generic placeholders such as "what actually changed", "what's
    new", "the final release" or "bugfix update" as the subtitle.
    Sections, in order:

@@ -1,5 +1,31 @@
 [
   {
+    "slug": "cinnamon-686",
+    "title": "Cinnamon 6.8.6: what actually changed",
+    "description": "A three-item point release tagged December 9 that keeps the power applet in step with hotplugged devices and drops a stray CSS class from the calendar countdown label.",
+    "pubDate": "2026-12-09T00:00:00.000Z",
+    "tags": [
+      "cinnamon",
+      "desktop-environment",
+      "release-notes"
+    ],
+    "distro": "Cinnamon",
+    "version": "6.8.6"
+  },
+  {
+    "slug": "zorin-182",
+    "title": "Zorin OS 18.2: what actually changed",
+    "description": "The December point release adds eight metric-compatible fonts for Office documents, Wine 11, a browser chooser, Brave Origin as the default browser and the Linux 7 kernel.",
+    "pubDate": "2026-12-09T00:00:00.000Z",
+    "tags": [
+      "zorin",
+      "distro",
+      "release-notes"
+    ],
+    "distro": "Zorin OS",
+    "version": "18.2"
+  },
+  {
     "slug": "cinnamon-685",
     "title": "Cinnamon 6.8.5: what actually changed",
     "description": "A fix-only point release tagged December 7 that repairs the keyring password retry, screen shield tab cycling, duplicate network notifications and touchscreen gesture rotation.",

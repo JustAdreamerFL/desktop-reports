@@ -1,5 +1,18 @@
 [
   {
+    "slug": "cinnamon-687",
+    "title": "Cinnamon 6.8.7: double shutdown requests no longer lock the desktop",
+    "description": "A four-fix point release tagged December 14, 2026. It stops two quick shutdown requests from locking up the desktop and fixes the inhibit applet, JPEG screenshots, and login session switching.",
+    "pubDate": "2026-12-14T00:00:00.000Z",
+    "tags": [
+      "cinnamon",
+      "desktop-environment",
+      "release-notes"
+    ],
+    "distro": "Cinnamon",
+    "version": "6.8.7"
+  },
+  {
     "slug": "cinnamon-686",
     "title": "Cinnamon 6.8.6: power applet keeps up with hotplugged devices",
     "description": "A three-item point release tagged December 9 that keeps the power applet in step with hotplugged devices and drops a stray CSS class from the calendar countdown label.",

@@ -1,5 +1,20 @@
 [
   {
+    "slug": "pantheon-90",
+    "title": "Pantheon 9.0: core components drop X11 support",
+    "description": "Gala, the Dock, the installer, and session-settings all published 9.0.0 in December 2026 with X11 support removed. elementary has not announced an OS 9 image yet.",
+    "pubDate": "2026-12-20T00:00:00.000Z",
+    "tags": [
+      "pantheon",
+      "desktop-environment",
+      "wayland",
+      "elementary-os",
+      "release-notes"
+    ],
+    "distro": "Pantheon",
+    "version": "9.0"
+  },
+  {
     "slug": "cinnamon-687",
     "title": "Cinnamon 6.8.7: double shutdown requests no longer lock the desktop",
     "description": "A four-fix point release tagged December 14, 2026. It stops two quick shutdown requests from locking up the desktop and fixes the inhibit applet, JPEG screenshots, and login session switching.",

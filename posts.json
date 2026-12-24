@@ -1,5 +1,20 @@
 [
   {
+    "slug": "pond-early-preview",
+    "title": "Pond early preview: a Linux OS that installs like a Windows app",
+    "description": "Butterfly Interaction's Arch-based desktop pairs a Niri window manager and one package manager for pacman, Nix and Flatpak with a Windows installer that makes room on the drive by itself. It is out now as an early preview, with Secure Boot support still in development.",
+    "pubDate": "2026-12-24T00:00:00.000Z",
+    "tags": [
+      "pond",
+      "distro",
+      "niri",
+      "arch",
+      "early-preview"
+    ],
+    "distro": "Pond",
+    "version": "Early Preview"
+  },
+  {
     "slug": "pantheon-90",
     "title": "Pantheon 9.0: core components drop X11 support",
     "description": "Gala, the Dock, the installer, and session-settings all published 9.0.0 in December 2026 with X11 support removed. elementary has not announced an OS 9 image yet.",
